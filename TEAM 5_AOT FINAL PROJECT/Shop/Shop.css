@@ -1,0 +1,1179 @@
+/* =========================================================
+   BLUEWIRE TECH — SHOP PAGE STYLESHEET
+   Brand Colors:
+   Electric Blue: #575AFA
+   Sunshine Yellow: #FFD21F
+   Near Black: #171717
+   Charcoal: #414141
+   White: #FFFFFF
+========================================================= */
+
+
+/* ==============================
+   1. GLOBAL PAGE SETTINGS
+============================== */
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 25px;
+}
+
+body {
+    margin: 0;
+    font-family: 'Kanit', Arial, sans-serif;
+    background-color: #FFFFFF;
+    color: #414141;
+}
+
+.shop-hero,
+.style-section,
+.device-section,
+.featured-section,
+.match-section {
+    font-family: 'Kanit', Arial, sans-serif;
+}
+
+
+/* ==============================
+   2. MAIN NAVBAR
+============================== */
+
+.bw-navbar-main {
+    background-color: #FFFFFF;
+    padding: 12px 40px;
+    font-family: 'Kanit', sans-serif;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+    border-bottom: 1px solid #EEEEEE;
+}
+
+.bw-navbar-main .navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #1746A2 !important;
+    font-size: 2rem;
+    font-weight: 900;
+    letter-spacing: 1.5px;
+    white-space: nowrap;
+}
+
+.bw-navbar-main .navbar-brand:hover,
+.navbar-brand:hover {
+    color: royalblue !important;
+}
+
+.navbar-logo {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.bw-navbar-content {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+/* Search Bar */
+
+.bw-search {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    max-width: 480px;
+    height: 43px;
+    background-color: #F3F5F9;
+    border: 1px solid #DCE2EC;
+    border-radius: 7px;
+    overflow: hidden;
+}
+
+.bw-search input {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    padding: 0 15px;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #303846;
+    font-family: 'Kanit', sans-serif;
+    font-size: 0.95rem;
+}
+
+.bw-search input::placeholder {
+    color: #8993A3;
+}
+
+.bw-search button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 100%;
+    border: none;
+    background-color: royalblue;
+    color: #FFFFFF;
+    font-size: 1.15rem;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.bw-search button:hover {
+    background-color: #1746A2;
+}
+
+.bw-search button img {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+
+/* Navigation Links */
+
+.bw-navbar-main .navbar-nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-left: auto;
+    white-space: nowrap;
+}
+
+.bw-navbar-main .nav-link {
+    position: relative;
+    padding: 12px 0 !important;
+    color: #303846 !important;
+    font-size: 1.02rem;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.bw-navbar-main .nav-link:hover {
+    color: royalblue !important;
+}
+
+/* Underline Animation */
+
+.bw-navbar-main .nav-link::after {
+    content: "";
+    position: absolute;
+    bottom: 3px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: royalblue;
+    transition: width 0.3s ease;
+}
+
+.bw-navbar-main .nav-link:hover::after,
+.bw-navbar-main .nav-link.active::after {
+    width: 100%;
+}
+
+/* Shop Button */
+
+.bw-navbar-main .navbar-nav .shop-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 9px 23px !important;
+    border: 2px solid royalblue;
+    border-radius: 30px;
+    background-color: royalblue !important;
+    color: #FFFFFF !important;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.shop-arrow {
+    font-size: 1.25rem;
+    line-height: 1;
+    transition: transform 0.3s ease;
+}
+
+.shop-button:hover .shop-arrow {
+    transform: translateX(5px);
+}
+
+.bw-navbar-main .shop-button:hover {
+    transform: translateY(-2px);
+    border-color: #1746A2;
+    background-color: #1746A2 !important;
+    color: #FFFFFF !important;
+    box-shadow: 0 4px 12px rgba(65, 105, 225, 0.25);
+}
+
+.bw-navbar-main .shop-button::after {
+    display: none;
+}
+
+
+/* ==============================
+   3. SECONDARY CATEGORY NAVBAR
+============================== */
+
+.bw-category-bar {
+    width: 100%;
+    padding: 0 40px;
+    overflow-x: auto;
+    background-color: #1746A2;
+    scrollbar-width: none;
+}
+
+.bw-category-bar::-webkit-scrollbar {
+    display: none;
+}
+
+.bw-category-links {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+    min-height: 43px;
+    white-space: nowrap;
+}
+
+.bw-category-links a {
+    position: relative;
+    display: flex;
+    align-items: center;
+    height: 43px;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-family: 'Kanit', sans-serif;
+    font-size: 0.96rem;
+    font-weight: 500;
+    transition: color 0.25s ease;
+}
+
+.bw-category-links a:hover {
+    color: #C9D8FF;
+}
+
+.bw-category-links a:not(.category-all)::after {
+    content: "";
+    position: absolute;
+    bottom: 5px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: #FFFFFF;
+    transition: width 0.3s ease;
+}
+
+.bw-category-links a:hover::after {
+    width: 100%;
+}
+
+.bw-category-links .category-all {
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+
+/* ==============================
+   4. SHOP HERO
+============================== */
+
+.shop-hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 540px;
+    padding: 60px 24px;
+    background-image: url("../Images/FlatLay.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    text-align: center;
+}
+
+.shop-hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.shop-eyebrow {
+    color: #171717;
+    font-weight: 700;
+    letter-spacing: 3px;
+    -webkit-text-stroke: 1px #000000;
+}
+
+.shop-hero h1 {
+    margin: 0;
+    color: #171717;
+    font-size: clamp(42px, 6vw, 76px);
+    font-weight: 800;
+    line-height: 1.05;
+    -webkit-text-stroke: 1px #000000;
+}
+
+.shop-hero h1 span {
+    display: block;
+    color: #575AFA;
+}
+
+.shop-primary-button {
+    display: inline-block;
+    padding: 15px 32px;
+    border-radius: 30px;
+    background-color: #575AFA;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: 700;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.shop-primary-button:hover {
+    transform: translateY(-3px);
+    background-color: #4144DB;
+}
+
+
+/* ==============================
+   5. SHARED SECTION HEADINGS
+============================== */
+
+.shop-section-heading {
+    margin: 0 auto 40px;
+    text-align: center;
+}
+
+.shop-section-heading h2 {
+    margin-bottom: 10px;
+    color: #575AFA;
+    font-size: 2.2rem;
+    font-weight: 800;
+}
+
+.shop-section-heading span {
+    color: #7B8492;
+    font-size: 1rem;
+}
+
+
+/* ==============================
+   6. EXPLORE YOUR AESTHETIC
+============================== */
+
+.style-section {
+    padding: 75px 24px;
+    background-color: #FFFFFF;
+}
+
+.style-section .shop-section-heading {
+    max-width: 1200px;
+    margin-bottom: 38px;
+    padding: 0 12px;
+}
+
+.style-section .shop-section-heading .shop-eyebrow,
+.style-section .shop-section-heading h2 {
+    color: #575AFA;
+}
+
+.style-section .style-intro {
+    display: block;
+    margin-top: 8px;
+    color: #53627A;
+    font-size: 1.05rem;
+    line-height: 1.7;
+}
+
+.style-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 26px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 12px;
+}
+
+.style-card {
+    position: relative;
+    display: block;
+    height: 310px;
+    overflow: hidden;
+    border-radius: 10px;
+    background-color: #E9EDF5;
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+.style-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.45s ease;
+}
+
+.style-card:hover img {
+    transform: scale(1.06);
+}
+
+.style-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 55px 25px 23px;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.78));
+}
+
+.style-overlay p {
+    margin-bottom: 5px;
+    color: #D7E2FF;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+}
+
+.style-overlay h3 {
+    margin-bottom: 5px;
+    color: #FFFFFF;
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+.style-overlay span {
+    color: #EEEEEE;
+    font-size: 0.9rem;
+}
+
+
+/* ==============================
+   7. SHOP BY DEVICE
+============================== */
+
+.device-section {
+    padding: 75px 7%;
+    background-color: #F3F5F9;
+}
+
+.device-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    width: 100%;
+    max-width: 860px;
+    margin: 0 auto;
+}
+
+.device-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 480px;
+    padding: 25px;
+    border: 1px solid #E5E9F0;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+    color: #303846;
+    text-align: center;
+    text-decoration: none;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.device-card:hover {
+    transform: translateY(-5px);
+    border-color: #575AFA;
+    box-shadow: 0 7px 20px rgba(0, 0, 0, 0.07);
+}
+
+.device-icon {
+    width: 100%;
+    height: 240px;
+    margin-bottom: 18px;
+    overflow: hidden;
+    border-radius: 7px;
+    background-color: #F3F5F9;
+}
+
+.device-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.device-card:hover .device-icon img {
+    transform: scale(1.05);
+}
+
+.device-card h3 {
+    margin-bottom: 7px;
+    color: #575AFA;
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+.device-card p {
+    margin-bottom: 15px;
+    color: #7B8492;
+    font-size: 0.9rem;
+}
+
+.device-card span {
+    color: #575AFA;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+
+/* ==============================
+   8. FEATURED ACCESSORIES
+============================== */
+
+.featured-section {
+    padding: 75px 7%;
+    background-color: #FFFFFF;
+}
+
+.featured-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.featured-card {
+    overflow: hidden;
+    border: 1px solid #E8EBF0;
+    border-radius: 9px;
+    background-color: #FFFFFF;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.featured-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 7px 22px rgba(0, 0, 0, 0.08);
+}
+
+.featured-card > img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.featured-info {
+    padding: 20px;
+}
+
+.featured-info p {
+    margin-bottom: 7px;
+    color: #575AFA;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+}
+
+.featured-info h3 {
+    margin-bottom: 12px;
+    color: #303846;
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.featured-info a {
+    color: #575AFA;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.featured-info a:hover {
+    color: #4144DB;
+}
+
+.featured-bottom {
+    margin-top: 35px;
+    text-align: center;
+}
+
+.shop-outline-button {
+    display: inline-block;
+    padding: 11px 25px;
+    border: 2px solid #575AFA;
+    border-radius: 30px;
+    color: #575AFA;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.shop-outline-button:hover {
+    background-color: #575AFA;
+    color: #FFFFFF;
+}
+
+
+/* ==============================
+   9. FIND YOUR TECH MATCH
+============================== */
+
+.match-section {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 65px;
+    padding: 85px 9%;
+    background-color: #FFD21F;
+}
+
+/* Match Image */
+
+.match-image {
+    height: 390px;
+    overflow: hidden;
+    border: 5px solid #FFFFFF;
+    border-radius: 14px;
+    background-color: #FFFFFF;
+    box-shadow: 0 8px 22px rgba(23, 23, 23, 0.12);
+}
+
+.match-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.match-image:hover img {
+    transform: scale(1.04);
+}
+
+/* Match Text */
+
+.match-content {
+    max-width: 520px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.match-content .shop-eyebrow {
+    margin-bottom: 15px;
+    color: #575AFA;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.match-content h2 {
+    margin-bottom: 12px;
+    color: #171717;
+    font-size: clamp(2rem, 3vw, 2.8rem);
+    font-weight: 800;
+    line-height: 1.15;
+}
+
+.match-content h3 {
+    margin-bottom: 20px;
+    color: #575AFA;
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+.match-content > p:not(.shop-eyebrow) {
+    margin-bottom: 28px;
+    color: #414141;
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+/* Match Button */
+
+.match-content .shop-primary-button {
+    display: inline-block;
+    padding: 13px 27px;
+    border: 2px solid #575AFA;
+    border-radius: 30px;
+    background-color: #575AFA;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.match-content .shop-primary-button:hover {
+    transform: translateY(-3px);
+    border-color: #171717;
+    background-color: #171717;
+    color: #FFFFFF;
+}
+
+
+/* ==============================
+   10. BLUEWIRE FOOTER
+============================== */
+
+.bw-footer {
+    overflow: hidden;
+    padding: 64px 5% 24px;
+    background-color: #171717;
+    color: #FFFFFF;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.bw-footer-top {
+    display: grid;
+    grid-template-columns: 1.5fr 2fr;
+    gap: 48px;
+    padding-bottom: 48px;
+    border-bottom: 1px solid #414141;
+}
+
+/* Newsletter */
+
+.bw-newsletter h3 {
+    margin: 0 0 12px;
+    color: #FFFFFF;
+    font-size: 1.25rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+.bw-newsletter p {
+    max-width: 380px;
+    margin: 0 0 20px;
+    color: #C4C4C4;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.bw-form {
+    display: flex;
+    max-width: 400px;
+    padding: 4px;
+    border: 1px solid #414141;
+    border-radius: 50px;
+    background-color: #292929;
+}
+
+.bw-form input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px 18px;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #FFFFFF;
+    font-size: 0.9rem;
+}
+
+.bw-form button {
+    padding: 10px 24px;
+    border: none;
+    border-radius: 50px;
+    background-color: #575AFA;
+    color: #FFFFFF;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.bw-form button:hover {
+    background-color: #4144DB;
+}
+
+/* Footer Links */
+
+.bw-links-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.bw-col h4 {
+    margin: 0 0 16px;
+    color: #FFFFFF;
+    font-size: 0.8rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.bw-col ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.bw-col li {
+    margin-bottom: 10px;
+}
+
+.bw-col a {
+    color: #C4C4C4;
+    font-size: 0.9rem;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.bw-col a:hover {
+    color: #FFD21F;
+}
+
+/* Footer Middle */
+
+.bw-footer-mid {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 28px 0;
+    border-bottom: 1px solid #414141;
+}
+
+/* Social Buttons */
+
+.bw-socials {
+    display: flex;
+    gap: 12px;
+}
+
+.bw-social-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 38px;
+    height: 38px;
+    border: 1px solid #414141;
+    border-radius: 50%;
+    background-color: #292929;
+    color: #FFFFFF;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.bw-social-btn:hover {
+    border-color: #575AFA;
+    background-color: #575AFA;
+}
+
+/* Language Selector */
+
+.bw-lang-select {
+    padding: 8px 16px;
+    border: 1px solid #414141;
+    border-radius: 20px;
+    background-color: #292929;
+    color: #FFFFFF;
+    font-size: 0.85rem;
+    cursor: pointer;
+}
+
+/* Footer Bottom */
+
+.bw-footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding-top: 24px;
+    color: #C4C4C4;
+    font-size: 0.8rem;
+}
+
+.bw-legal-links a {
+    margin-left: 20px;
+    color: #C4C4C4;
+    text-decoration: none;
+}
+
+.bw-legal-links a:hover {
+    color: #FFD21F;
+}
+
+.bw-watermark {
+    margin-top: 32px;
+    color: #292929;
+    font-size: clamp(3.5rem, 13vw, 11rem);
+    font-weight: 900;
+    letter-spacing: -0.04em;
+    line-height: 0.85;
+    text-align: center;
+    user-select: none;
+}
+
+
+/* ==============================
+   11. to make it responsive
+============================== */
+
+/* Tablets and smaller laptops */
+
+@media (max-width: 991px) {
+
+    /* Navbar */
+
+    .bw-navbar-main {
+        padding: 12px 20px;
+    }
+
+    .bw-navbar-main .navbar-brand {
+        font-size: 1.65rem;
+    }
+
+    .navbar-logo {
+        width: 45px;
+        height: 45px;
+    }
+
+    .bw-navbar-content {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+        padding-top: 15px;
+    }
+
+    .bw-search {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .bw-navbar-main .navbar-nav {
+        align-items: flex-start;
+        gap: 8px;
+        margin-left: 0;
+    }
+
+    .bw-navbar-main .nav-link {
+        padding: 8px 0 !important;
+    }
+
+    .bw-navbar-main .shop-button {
+        margin-top: 5px;
+    }
+
+    .bw-category-bar {
+        padding: 0 20px;
+    }
+
+    .bw-category-links {
+        gap: 25px;
+    }
+
+    /* Shop Sections */
+
+    .shop-hero {
+        padding: 65px 6%;
+    }
+
+    .shop-hero h1 {
+        font-size: 2.7rem;
+    }
+
+    .style-section,
+    .device-section,
+    .featured-section {
+        padding: 60px 5%;
+    }
+
+    .style-card {
+        height: 260px;
+    }
+
+    .device-grid,
+    .featured-grid {
+        gap: 15px;
+    }
+
+    .featured-card > img {
+        height: 210px;
+    }
+
+    .match-section {
+        gap: 25px;
+        padding: 60px 5%;
+    }
+
+    .match-content h2 {
+        font-size: 1.8rem;
+    }
+
+    .match-content h3 {
+        font-size: 1.5rem;
+    }
+
+    .match-image {
+        height: 280px;
+    }
+}
+
+
+/* Smaller screens */
+
+@media (max-width: 768px) {
+
+    /* Footer */
+
+    .bw-footer-top {
+        grid-template-columns: 1fr;
+    }
+
+    .bw-links-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* Style Section */
+
+    .style-section {
+        padding: 55px 16px;
+    }
+
+    .style-grid {
+        gap: 18px;
+        padding: 0 4px;
+    }
+
+    /* Tech Match */
+
+    .match-section {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        padding: 55px 24px;
+    }
+
+    .match-image {
+        height: 300px;
+    }
+
+    .match-content {
+        max-width: 100%;
+    }
+}
+
+
+/* Mobile Phones */
+
+@media (max-width: 600px) {
+
+    /* Hero */
+
+    .shop-hero {
+        min-height: 300px;
+        padding: 55px 7%;
+    }
+
+    .shop-hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .shop-hero-content > p:not(.shop-eyebrow) {
+        font-size: 0.92rem;
+    }
+
+    /* Section Headings */
+
+    .shop-section-heading h2 {
+        font-size: 1.8rem;
+    }
+
+    .shop-section-heading span {
+        font-size: 0.88rem;
+    }
+
+    /* Section Spacing */
+
+    .style-section,
+    .device-section,
+    .featured-section {
+        padding: 50px 5%;
+    }
+
+    /* Aesthetic Grid */
+
+    .style-grid {
+        grid-template-columns: 1fr;
+        gap: 17px;
+    }
+
+    .style-card {
+        height: 240px;
+    }
+
+    .style-overlay h3 {
+        font-size: 1.5rem;
+    }
+
+    /* Device and Featured Grids */
+
+    .device-grid,
+    .featured-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        max-width: 450px;
+    }
+
+    .device-card {
+        min-height: 420px;
+    }
+
+    .device-icon {
+        height: 190px;
+    }
+
+    .featured-card > img {
+        height: 230px;
+    }
+
+    /* Tech Match */
+
+    .match-section {
+        gap: 25px;
+        padding: 50px 6%;
+    }
+
+    .match-content h2 {
+        font-size: 1.8rem;
+    }
+
+    .match-content h3 {
+        font-size: 1.5rem;
+    }
+
+    .match-image {
+        height: 230px;
+    }
+
+    /* Navbar */
+
+    .bw-navbar-main .navbar-brand {
+        font-size: 1.4rem;
+    }
+
+    .navbar-logo {
+        width: 40px;
+        height: 40px;
+    }
+
+    .bw-category-links {
+        gap: 22px;
+    }
+
+    .bw-category-links a {
+        font-size: 0.88rem;
+    }
+
+    /* Footer */
+
+    .bw-footer {
+        padding: 50px 6% 20px;
+    }
+
+    .bw-footer-bottom {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .bw-legal-links a:first-child {
+        margin-left: 0;
+    }
+}

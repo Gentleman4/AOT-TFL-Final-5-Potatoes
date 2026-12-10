@@ -1,0 +1,1711 @@
+/* Line 3 - 291 is the Nav Bar for shop and the rest of the code, being worked on by Gent Vucetaj */
+
+/* ==============================
+   BLUEWIRE NAVBAR
+============================== */
+/* Main Navbar */
+.bw-navbar-main {
+    background-color: #ffffff;
+    padding: 12px 40px;
+    font-family: 'Kanit', sans-serif;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+    border-bottom: 1px solid #eeeeee;
+}
+/* Branding */
+.bw-navbar-main .navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #1746a2 !important;
+    font-size: 2rem;
+    font-weight: 900;
+    letter-spacing: 1.5px;
+    white-space: nowrap;
+}
+.navbar-brand:hover {
+    color: royalblue !important;
+}
+/* Logo */
+.navbar-logo {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+/* Navbar Content */
+.bw-navbar-content {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+/* Search Bar */
+.bw-search {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    max-width: 480px;
+    height: 43px;
+    background-color: #f3f5f9;
+    border: 1px solid #dce2ec;
+    border-radius: 7px;
+    overflow: hidden;
+}
+.bw-search input {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    padding: 0 15px;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #303846;
+    font-family: 'Kanit', sans-serif;
+    font-size: 0.95rem;
+}
+.bw-search input::placeholder {
+    color: #8993a3;
+}
+.bw-search button {
+    height: 100%;
+    width: 48px;
+    border: none;
+    background-color: royalblue;
+    color: white;
+    font-size: 1.15rem;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+.bw-search button:hover {
+    background-color: #1746a2;
+}
+/* Main Navigation Links */
+.bw-navbar-main .navbar-nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-left: auto;
+    white-space: nowrap;
+}
+.bw-navbar-main .nav-link {
+    color: #303846 !important;
+    font-size: 1.02rem;
+    font-weight: 600;
+    padding: 12px 0 !important;
+    position: relative;
+    transition: color 0.3s ease;
+}
+/* Link Hover */
+.bw-navbar-main .nav-link:hover {
+    color: royalblue !important;
+}
+/* Underline Animation */
+.bw-navbar-main .nav-link::after {
+    content: "";
+    position: absolute;
+    bottom: 3px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: royalblue;
+    transition: width 0.3s ease;
+}
+.bw-navbar-main .nav-link:hover::after,
+.bw-navbar-main .nav-link.active::after {
+    width: 100%;
+}
+/* SHOP BUTTON */
+.bw-navbar-main .navbar-nav .shop-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background-color: royalblue !important;
+    color: #ffffff !important;
+    border: 2px solid royalblue;
+    border-radius: 30px;
+    padding: 9px 23px !important;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+/* Shop Arrow */
+.shop-arrow {
+    font-size: 1.25rem;
+    line-height: 1;
+    transition: transform 0.3s ease;
+}
+.shop-button:hover .shop-arrow {
+    transform: translateX(5px);
+}
+/* Shop Hover */
+.bw-navbar-main .shop-button:hover {
+    background-color: #1746a2 !important;
+    border-color: #1746a2;
+    color: #ffffff !important;
+    box-shadow: 0 4px 12px rgba(65, 105, 225, 0.25);
+    transform: translateY(-2px);
+}
+/* Remove Shop Underline */
+.bw-navbar-main .shop-button::after {
+    display: none;
+}
+.bw-search button {
+    height: 100%;
+    width: 48px;
+    border: none;
+    background-color: royalblue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+.bw-search button img {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+
+/* ==============================
+   SECONDARY NAVIGATION BAR (for some style points)
+============================== */
+.bw-category-bar {
+    background-color: #1746a2;
+    padding: 0 40px;
+    width: 100%;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+.bw-category-bar::-webkit-scrollbar {
+    display: none;
+}
+.bw-category-links {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+    min-height: 43px;
+    white-space: nowrap;
+}
+.bw-category-links a {
+    display: flex;
+    align-items: center;
+    height: 43px;
+    color: #ffffff;
+    text-decoration: none;
+    font-family: 'Kanit', sans-serif;
+    font-size: 0.96rem;
+    font-weight: 500;
+    transition: all 0.25s ease;
+    position: relative;
+}
+.bw-category-links a:hover {
+    color: #c9d8ff;
+}
+/* Secondary Link Hover Underline */
+.bw-category-links a:not(.category-all)::after {
+    content: "";
+    position: absolute;
+    bottom: 5px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: white;
+    transition: width 0.3s ease;
+}
+.bw-category-links a:hover::after {
+    width: 100%;
+}
+/* All Categories */
+.bw-category-links .category-all {
+    font-weight: 700;
+    font-size: 1rem;
+}
+/* ==============================
+   RESPONSIVE DESIGN (For phones)
+============================== */
+@media (max-width: 991px) {
+
+    .bw-navbar-main {
+        padding: 12px 20px;
+    }
+
+    .bw-navbar-main .navbar-brand {
+        font-size: 1.65rem;
+    }
+
+    .navbar-logo {
+        width: 45px;
+        height: 45px;
+    }
+
+    .bw-navbar-content {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+        padding-top: 15px;
+    }
+
+    .bw-search {
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .bw-navbar-main .navbar-nav {
+        gap: 8px;
+        align-items: flex-start;
+        margin-left: 0;
+    }
+
+    .bw-navbar-main .nav-link {
+        padding: 8px 0 !important;
+    }
+
+    .bw-navbar-main .shop-button {
+        margin-top: 5px;
+    }
+
+    .bw-category-bar {
+        padding: 0 20px;
+    }
+
+    .bw-category-links {
+        gap: 25px;
+    }
+}
+@media (max-width: 480px) {
+
+    .bw-navbar-main .navbar-brand {
+        font-size: 1.4rem;
+    }
+
+    .navbar-logo {
+        width: 40px;
+        height: 40px;
+    }
+
+    .bw-category-links {
+        gap: 22px;
+    }
+
+    .bw-category-links a {
+        font-size: 0.88rem;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Header */
+.main-header {
+    width: 100%;
+    min-height: 500px; 
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 4rem 3rem; 
+    background: 
+        linear-gradient(180deg, rgba(64, 79, 177, 0.92) 0%, rgba(21, 99, 216, 0.267) 60%, #1482ad 100%),
+        url("https://cdn.shopify.com/s/files/1/1036/4113/files/MountainBlue-01.png?v=1792393865") center/cover no-repeat;
+    color: #eff319;
+    border-bottom: 1px solid rgba(9, 207, 241, 0.918);
+}
+
+.header-left,
+.header-right  {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 1.5rem;
+    color: #222;
+}
+
+.header-image {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    object-fit: contain;
+}
+
+.header-right{ justify-content: flex-end;
+
+}
+
+.header-left i, .header-right i { cursor: pointer;
+
+}
+
+
+.card-img-top {
+  width: 100%;
+  height: 220px; 
+  object-fit: contain; 
+  padding: 1rem;
+}
+
+body {
+  background-color: #243dddd3;
+  color: #ffffff;
+}
+
+/* About Us Section */
+#about_us_section {
+  padding-top: 4rem;
+  padding-bottom: 3rem;
+}
+
+#about_us_section h2 {
+  color: #c7d6e2;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+#about_us_section .about_us p {
+  color: #efeff1;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  margin-bottom: 2.5rem;
+}
+
+/* Subtext Section */
+.service-item h4 {
+  color: #d8ebf3;
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 0.6rem;
+}
+
+.service-item p {
+  color: #d6dee9;
+  font-size: 0.98rem;
+  line-height: 1.65;
+}
+
+/* Accessories Section */
+rgb(225, 228, 67)rgb(243, 247, 45)
+#my-team {
+  background: linear-gradient(180deg, #4859cc 0%, #d4e443 100%);
+  padding: 3.5rem 0 5rem 0;rgb(219, 238, 53)
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+#my-team h2 {
+  color: #ffffff;
+  font-weight: 700;
+  margin-bottom: 2rem;
+}
+
+#my-team .card {
+  height: 100%;
+  background-color: #6173e7;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+#my-team .card:hover {
+  transform: translateY(-5px);
+  border-color: #f2f540;
+}
+
+#my-team .card-img-top {
+  background-color: #ffffff;
+}
+
+#my-team .card-body {
+  background-color: #5869d6;
+  padding: 1.25rem;
+}
+
+#my-team .card-title {
+  color: #ffffff;
+  font-weight: 600;
+  margin-bottom: 0;
+}
+
+
+
+
+/*footer*/
+.bw-footer {
+  background: linear-gradient(navy, gold);
+  color: navy;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  padding: 64px 5% 24px;
+  overflow: hidden;
+}
+
+.bw-footer-top {
+  display: grid;
+  grid-template-columns: 1.5fr 2fr;
+  gap: 48px;
+  padding-bottom: 48px;
+  border-bottom: 1px solid #2a2a2a;
+}
+
+/* Newsletter Section */
+.bw-newsletter h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 0 0 12px;
+  letter-spacing: -0.02em;
+}
+
+.bw-newsletter p {
+  color: #a0a0a0;
+  font-size: 0.9rem;
+  margin: 0 0 20px;
+  max-width: 380px;
+  line-height: 1.5;
+}
+
+.bw-form {
+  display: flex;
+  max-width: 400px;
+  background: #1e1e1e;
+  border-radius: 50px;
+  padding: 4px;
+  border: 1px solid #333;
+}
+
+.bw-form input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  padding: 12px 18px;
+  color: #fff;
+  font-size: 0.9rem;
+  outline: none;
+}
+
+.bw-form button {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 50px;
+  padding: 10px 24px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.bw-form button:hover {
+  background: #1d4ed8;
+}
+
+.bw-links-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.bw-col h4 {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #ffffff;
+  margin: 0 0 16px;
+}
+
+.bw-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.bw-col li {
+  margin-bottom: 10px;
+}
+
+.bw-col a {
+  color: black;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.2s;
+}
+
+.bw-col a:hover {
+  color: #ffffff;
+}
+
+.bw-footer-mid {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 28px 0;
+  border-bottom: 1px solid #2a2a2a;
+}
+
+.bw-socials {
+  display: flex;
+  gap: 12px;
+}
+
+.bw-social-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #1e1e1e;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: bold;
+  border: 1px solid #333;
+  transition: all 0.2s;
+}
+
+.bw-social-btn:hover {
+  background: #2563eb;
+  border-color: #2563eb;
+}
+
+.bw-lang-select {
+  background: #1e1e1e;
+  color: #fff;
+  border: 1px solid #333;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.bw-footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding-top: 24px;
+  font-size: 0.8rem;
+  color: #777;
+}
+
+.bw-legal-links a {
+  color: #777;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+.bw-legal-links a:hover {
+  color: #fff;
+}
+
+.bw-watermark {
+  font-size: clamp(3.5rem, 13vw, 11rem);
+  font-weight: 900;
+  letter-spacing: -0.04em;
+  color: #1a1a1a;
+  text-align: center;
+  line-height: 0.85;
+  margin-top: 32px;
+  user-select: none;
+}
+
+@media (max-width: 768px) {
+  .bw-footer-top {
+    grid-template-columns: 1fr;
+  }
+  .bw-links-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
+
+/* Form Page CSS */
+/* GENERAL */
+body {
+    font-family: Arial, sans-serif;
+    color: gold;
+    background-color: navy;
+    margin: 0;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: white ;
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    color: black;
+    font-size: 1.5rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.nav-link {
+    color: black;
+    font-weight: 600;
+    margin-left: 15px;
+    transition: 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: royalblue;
+}
+
+.navbar-logo {
+    width: 100px;
+}
+
+/* PAGE HEADER */
+.support-header {
+    background: linear-gradient(20deg, royalblue, gold);
+    padding: 85px 20px;
+}
+
+.support-header h1 {
+    font-size: 3.2rem;
+    font-weight: 800;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.support-header p {
+    color: lightgray;
+    font-size: 1.1rem;
+}
+
+.support-tagline {
+    color: #A17B16;
+    font-size: 0.85rem;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+/* SECTION HEADINGS */
+.section-heading h2 {
+    font-size: 2.3rem;
+    font-weight: 800;
+    color: gold(249, 249, 255);
+    margin-bottom: 12px;
+}
+
+.section-heading p {
+    color: rgb(236, 219,59);
+    font-size: 1rem;
+}
+
+/* CONTACT SECTION */
+.contact-section {
+    background-color: royalblue;
+    padding: 70px 0;
+}
+
+.contact-section form {
+    background-color: whitesmoke;
+    padding: 40px;
+    border-radius: 20px;
+    border: 1px solid white;
+    box-shadow: 0 8px 2px rgb(65, 105, 225);
+}
+
+.form-label {
+    color: #17345B;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.form-control,
+.form-select {
+    border: 1px solid #C8DCEC;
+    border-radius: 10px;
+    padding: 13px;
+    color: #17345B;
+}
+
+.form-control::placeholder {
+    color: #A0AEC0;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: royalblue;
+    box-shadow: 0 0 0 3px rgba(65, 105, 225);
+}
+
+/* CONTACT BUTTON */
+.contact-btn {
+    background-color: #17345B;
+    color: #FFFFFF;
+    padding: 13px 28px;
+    border-radius: 10px;
+    font-weight: bold;
+    border: none;
+    transition: 0.3s;
+}
+
+.contact-btn:hover {
+    background-color: #75B9E8;
+    color: #17345B;
+    transform: translateY(-2px);
+}
+
+/* PRODUCT QUIZ */
+.quiz-section {
+    background-color: royalblue;
+    padding: 75px 0;
+}
+
+.quiz-question {
+    background-color: white;
+    padding: 28px;
+    border-radius: 16px;
+    border: 1px solid #DCEAF4;
+    border-left: 6px solid gold;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 18px rgba(23, 52, 91, 0.06);
+    transition: 0.3s;
+}
+
+.quiz-question:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgba(23, 52, 91, 0.1);
+}
+
+.quiz-question h4 {
+    color: #17345B;
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.form-check {
+    margin-bottom: 13px;
+}
+
+.form-check-input {
+    border-color: navy;
+    cursor: pointer;
+}
+
+.form-check-input:checked {
+    background-color: #17345B;
+    border-color: #17345B;
+}
+
+.form-check-label {
+    color: navy;
+    cursor: pointer;
+}
+
+/* QUIZ BUTTON */
+.quiz-btn {
+    background-color: #F5D879;
+    color: #17345B;
+    padding: 14px 30px;
+    border-radius: 10px;
+    font-weight: bold;
+    border: none;
+    transition: 0.3s;
+}
+
+.quiz-btn:hover {
+    background-color: #EAC34F;
+    color: #17345B;
+    transform: translateY(-2px);
+}
+
+/* QUIZ RESULT */
+#quizResult {
+    background-color: #FFFFFF;
+    color: #17345B;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #DCEAF4;
+    box-shadow: 0 5px 15px rgba(23, 52, 91, 0.07);
+}
+
+#quizResult h3 {
+    font-weight: bold;
+    color: #A17B16;
+}
+
+#quizResult h4 {
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+/* FAQ SECTION */
+.faq-section {
+    background-color: royalblue;
+    padding: 75px 0;
+}
+
+.faq-item {
+    background-color: #F3F9FD;
+    border: 1px solid #DCEAF4;
+    border-radius: 12px;
+    padding: 20px;
+    transition: 0.3s;
+}
+
+.faq-item:hover {
+    border-color: #75B9E8;
+}
+
+.faq-item summary {
+    color: #17345B;
+    font-weight: bold;
+    cursor: pointer;
+    list-style: none;
+}
+
+.faq-item summary::after {
+    content: "+";
+    float: right;
+    color: #A17B16;
+    font-size: 1.2rem;
+}
+
+.faq-item details[open] summary::after {
+    content: " ";
+}
+
+.faq-item p {
+    color: #64748B;
+    margin-top: 15px;
+    margin-bottom: 0;
+    line-height: 1.7;
+}
+
+/* =====================================================
+   BLUEWIRE TECH — SHARED BRAND THEME
+   Applies to Home, Accessories, and Contact & Support
+   Navbar and footer styles are intentionally untouched.
+===================================================== */
+
+
+/* ==============================
+   1. GENERAL PAGE COLORS
+============================== */
+
+body {
+    background-color: #FFFFFF;
+    color: #414141;
+    font-family: 'Kanit', sans-serif;
+}
+
+
+/* ==============================
+   2. HOME PAGE HEADER
+============================== */
+
+.main-header {
+    background:
+        linear-gradient(
+            135deg,
+            rgba(87, 90, 250, 0.88),
+            rgba(23, 23, 23, 0.72)
+        ),
+        url("https://cdn.shopify.com/s/files/1/1036/4113/files/MountainBlue-01.png?v=1792393865")
+        center/cover no-repeat;
+
+    color: #FFFFFF;
+    border-bottom: 4px solid #FFD21F;
+}
+
+.main-header .container h1 {
+    color: #FFD21F;
+    font-weight: 900;
+}
+
+.main-header .container h4 {
+    color: #FFFFFF;
+    font-weight: 400;
+}
+
+.header-left,
+.header-right {
+    color: #FFFFFF;
+}
+
+
+/* ==============================
+   3. HOME PAGE — ABOUT US
+============================== */
+
+#about_us_section {
+    background-color: #FFFFFF;
+}
+
+#about_us_section h2 {
+    color: #575AFA;
+    font-weight: 800;
+}
+
+#about_us_section .about_us p {
+    color: #414141;
+}
+
+.service-item h4 {
+    color: #575AFA;
+    font-weight: 700;
+}
+
+.service-item p {
+    color: #414141;
+}
+
+
+/* ==============================
+   4. ACCESSORIES SECTIONS
+============================== */
+
+#some-accessories {
+    padding: 70px 0;
+    background-color: #F4F5FF;
+}
+
+#some-accessories h2 {
+    margin-bottom: 35px;
+    color: #575AFA;
+    font-weight: 800;
+}
+
+/* Product Cards */
+
+#some-accessories .product-card,
+#some-accessories .card {
+    height: 100%;
+    overflow: hidden;
+    border: 1px solid #E5E5F5;
+    border-radius: 12px;
+    background-color: #FFFFFF;
+    transition: all 0.3s ease;
+}
+
+#some-accessories .product-card:hover,
+#some-accessories .card:hover {
+    transform: translateY(-5px);
+    border-color: #FFD21F;
+    box-shadow: 0 8px 22px rgba(23, 23, 23, 0.10);
+}
+
+#some-accessories .card-img-top {
+    background-color: #FFFFFF;
+}
+
+#some-accessories .card-body {
+    padding: 22px;
+    background-color: #FFFFFF;
+}
+
+#some-accessories .card-title {
+    color: #575AFA;
+    font-weight: 700;
+}
+
+#some-accessories .card-text {
+    color: #414141;
+}
+
+/* Product Buttons */
+
+#some-accessories .btn-primary {
+    border: 2px solid #575AFA;
+    border-radius: 25px;
+    background-color: #575AFA;
+    color: #FFFFFF;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+#some-accessories .btn-primary:hover {
+    border-color: #FFD21F;
+    background-color: #FFD21F;
+    color: #171717;
+}
+
+
+/* ==============================
+   5. TEAM SECTION (IF USED)
+============================== */
+
+#my-team {
+    background: #575AFA;
+    border-top: 3px solid #FFD21F;
+}
+
+#my-team h2 {
+    color: #FFFFFF;
+}
+
+#my-team .card {
+    background-color: #FFFFFF;
+    border: 2px solid transparent;
+}
+
+#my-team .card:hover {
+    border-color: #FFD21F;
+}
+
+#my-team .card-body {
+    background-color: #FFFFFF;
+}
+
+#my-team .card-title {
+    color: #575AFA;
+}
+
+
+/* ==============================
+   6. CONTACT & SUPPORT PAGE HEADER
+============================== */
+
+.support-header {
+    background: linear-gradient(
+        135deg,
+        #575AFA 0%,
+        #4144DB 65%,
+        #FFD21F 100%
+    );
+    padding: 85px 20px;
+}
+
+.support-header h1 {
+    color: #FFFFFF;
+    font-weight: 900;
+}
+
+.support-header p {
+    color: #FFFFFF;
+    font-size: 1.1rem;
+}
+
+.support-tagline {
+    color: #FFD21F;
+    font-size: 0.85rem;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+
+/* ==============================
+   7. SECTION HEADINGS
+============================== */
+
+.section-heading h2 {
+    color: #575AFA;
+    font-size: 2.3rem;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.section-heading p {
+    color: #414141;
+    font-size: 1rem;
+}
+
+/* Headings inside the blue quiz section */
+
+.quiz-section .section-heading h2 {
+    color: #FFD21F;
+}
+
+.quiz-section .section-heading p {
+    color: #FFFFFF;
+}
+
+.quiz-section .section-heading .support-tagline {
+    color: #FFD21F;
+}
+
+
+/* ==============================
+   8. CONTACT FORM SECTION
+============================== */
+
+.contact-section {
+    background-color: #F4F5FF;
+    padding: 70px 0;
+}
+
+.contact-section form {
+    background-color: #FFFFFF;
+    padding: 40px;
+    border: 1px solid #E5E5F5;
+    border-radius: 16px;
+    box-shadow: 0 8px 22px rgba(23, 23, 23, 0.07);
+}
+
+.form-label {
+    color: #171717;
+    font-weight: 700;
+}
+
+.form-control,
+.form-select {
+    border: 1px solid #D5D7F5;
+    border-radius: 9px;
+    color: #414141;
+}
+
+.form-control::placeholder {
+    color: #929292;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #575AFA;
+    box-shadow: 0 0 0 3px rgba(87, 90, 250, 0.15);
+}
+
+/* Contact Button */
+
+.contact-btn {
+    padding: 13px 28px;
+    border: 2px solid #575AFA;
+    border-radius: 25px;
+    background-color: #575AFA;
+    color: #FFFFFF;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.contact-btn:hover {
+    transform: translateY(-2px);
+    border-color: #FFD21F;
+    background-color: #FFD21F;
+    color: #171717;
+}
+
+
+/* ==============================
+   9. FIND YOUR TECH MATCH QUIZ
+============================== */
+
+.quiz-section {
+    padding: 75px 0;
+    background-color: #575AFA;
+}
+
+/* Individual Questions */
+
+.quiz-question {
+    padding: 28px;
+    margin-bottom: 25px;
+    border: 1px solid #E5E5F5;
+    border-left: 6px solid #FFD21F;
+    border-radius: 14px;
+    background-color: #FFFFFF;
+    box-shadow: 0 5px 18px rgba(23, 23, 23, 0.08);
+    transition: all 0.3s ease;
+}
+
+.quiz-question:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgba(23, 23, 23, 0.12);
+}
+
+.quiz-question h4 {
+    color: #575AFA;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+/* Quiz Answers */
+
+.form-check {
+    margin-bottom: 13px;
+}
+
+.form-check-input {
+    border-color: #575AFA;
+    cursor: pointer;
+}
+
+.form-check-input:checked {
+    border-color: #575AFA;
+    background-color: #575AFA;
+}
+
+.form-check-label {
+    color: #414141;
+    cursor: pointer;
+}
+
+/* Quiz Button */
+
+.quiz-btn {
+    padding: 14px 30px;
+    border: 2px solid #FFD21F;
+    border-radius: 25px;
+    background-color: #FFD21F;
+    color: #171717;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.quiz-btn:hover {
+    transform: translateY(-2px);
+    border-color: #FFFFFF;
+    background-color: #FFFFFF;
+    color: #575AFA;
+}
+
+/* Quiz Result */
+
+#quizResult {
+    padding: 25px;
+    border: 1px solid #E5E5F5;
+    border-radius: 14px;
+    background-color: #FFFFFF;
+    color: #414141;
+    box-shadow: 0 5px 15px rgba(23, 23, 23, 0.07);
+}
+
+#quizResult h3 {
+    color: #575AFA;
+    font-weight: 800;
+}
+
+#quizResult h4 {
+    margin-top: 12px;
+    color: #171717;
+    font-weight: 700;
+}
+
+
+/* ==============================
+   10. FREQUENTLY ASKED QUESTIONS
+============================== */
+
+.faq-section {
+    padding: 75px 0;
+    background-color: #FFFFFF;
+}
+
+.faq-item {
+    padding: 20px;
+    border: 1px solid #E5E5F5;
+    border-radius: 12px;
+    background-color: #F4F5FF;
+    transition: all 0.3s ease;
+}
+
+.faq-item:hover {
+    border-color: #575AFA;
+}
+
+.faq-item summary {
+    color: #575AFA;
+    font-weight: 700;
+    cursor: pointer;
+    list-style: none;
+}
+
+.faq-item summary::after {
+    content: "+";
+    float: right;
+    color: #575AFA;
+    font-size: 1.2rem;
+    font-weight: 800;
+}
+
+.faq-item details[open] summary::after {
+    content: "−";
+    color: #575AFA;
+}
+
+.faq-item p {
+    margin-top: 15px;
+    margin-bottom: 0;
+    color: #414141;
+    line-height: 1.7;
+}
+
+/* ==============================
+   10. BLUEWIRE FOOTER
+============================== */
+
+.bw-footer {
+    overflow: hidden;
+    padding: 64px 5% 24px;
+    background-color: #171717 !important;
+    background: #171717 !important;
+    background-image: none !important;
+    color: #FFFFFF;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+.bw-footer-top {
+    display: grid;
+    grid-template-columns: 1.5fr 2fr;
+    gap: 48px;
+    padding-bottom: 48px;
+    border-bottom: 1px solid #414141;
+}
+/* Newsletter */
+.bw-newsletter h3 {
+    margin: 0 0 12px;
+    color: #FFFFFF;
+    font-size: 1.25rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+.bw-newsletter p {
+    max-width: 380px;
+    margin: 0 0 20px;
+    color: #C4C4C4;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+.bw-form {
+    display: flex;
+    max-width: 400px;
+    padding: 4px;
+    border: 1px solid #414141;
+    border-radius: 50px;
+    background-color: #292929;
+}
+.bw-form input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px 18px;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #FFFFFF;
+    font-size: 0.9rem;
+}
+
+.bw-form button {
+    padding: 10px 24px;
+    border: none;
+    border-radius: 50px;
+    background-color: #575AFA;
+    color: #FFFFFF;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.bw-form button:hover {
+    background-color: #4144DB;
+}
+
+/* Footer Links */
+
+.bw-links-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.bw-col h4 {
+    margin: 0 0 16px;
+    color: #FFFFFF;
+    font-size: 0.8rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.bw-col ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.bw-col li {
+    margin-bottom: 10px;
+}
+
+.bw-col a {
+    color: #C4C4C4;
+    font-size: 0.9rem;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.bw-col a:hover {
+    color: #FFD21F;
+}
+
+/* Footer Middle */
+
+.bw-footer-mid {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 28px 0;
+    border-bottom: 1px solid #414141;
+}
+
+/* Social Buttons */
+
+.bw-socials {
+    display: flex;
+    gap: 12px;
+}
+
+.bw-social-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 38px;
+    height: 38px;
+    border: 1px solid #414141;
+    border-radius: 50%;
+    background-color: #292929;
+    color: #FFFFFF;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.bw-social-btn:hover {
+    border-color: #575AFA;
+    background-color: #575AFA;
+}
+
+/* Language Selector */
+
+.bw-lang-select {
+    padding: 8px 16px;
+    border: 1px solid #414141;
+    border-radius: 20px;
+    background-color: #292929 !important;
+    color: #FFFFFF;
+    font-size: 0.85rem;
+    cursor: pointer;
+}
+
+/* Footer Bottom */
+
+.bw-footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding-top: 24px;
+    color: #C4C4C4;
+    font-size: 0.8rem;
+}
+
+.bw-legal-links a {
+    margin-left: 20px;
+    color: #C4C4C4;
+    text-decoration: none;
+}
+
+.bw-legal-links a:hover {
+    color: #FFD21F;
+}
+
+.bw-watermark {
+    margin-top: 32px;
+    color: #292929;
+    font-size: clamp(3.5rem, 13vw, 11rem);
+    font-weight: 900;
+    letter-spacing: -0.04em;
+    line-height: 0.85;
+    text-align: center;
+    user-select: none;
+}
+
+/* ==============================
+   MEET THE TEAM SECTION
+============================== */
+
+#team-section {
+    --team-visible: 3;
+    padding: 80px 0;
+    background-color: #F4F5FF;
+}
+
+/* Section Heading */
+
+.team-heading {
+    margin-bottom: 45px;
+    text-align: center;
+}
+
+.team-eyebrow {
+    margin-bottom: 10px;
+    color: #575AFA;
+    font-size: 0.85rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.team-heading h2 {
+    margin-bottom: 12px;
+    color: #171717;
+    font-size: 2.5rem;
+    font-weight: 900;
+}
+
+.team-heading > p:last-child {
+    color: #414141;
+    font-size: 1rem;
+}
+
+/* Carousel */
+
+.team-carousel {
+    width: 100%;
+}
+
+.team-viewport {
+    width: 100%;
+    overflow: hidden;
+}
+
+.team-track {
+    display: flex;
+    gap: 24px;
+    transition: transform 0.45s ease;
+}
+
+/* Individual Team Cards */
+
+.team-card {
+    flex: 0 0 calc((100% - 48px) / 3);
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid #E5E5F5;
+    border-radius: 12px;
+    background-color: #FFFFFF;
+    text-align: center;
+    box-shadow: 0 5px 18px rgba(23, 23, 23, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.team-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(23, 23, 23, 0.12);
+}
+
+/* Vertical Team Photos */
+
+.team-photo {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    background-color: #E5E5F5;
+}
+
+/* Names and Descriptions */
+
+.team-info {
+    padding: 22px 18px 25px;
+}
+
+.team-info h3 {
+    margin-bottom: 10px;
+    color: #575AFA;
+    font-size: 1.3rem;
+    font-weight: 800;
+}
+
+.team-info p {
+    margin: 0;
+    color: #414141;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* Carousel Arrows */
+
+.team-controls {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.team-controls button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 45px;
+    height: 45px;
+    border: 2px solid #575AFA;
+    border-radius: 50%;
+    background-color: #575AFA;
+    color: #FFFFFF;
+    font-size: 1.4rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.team-controls button:hover:not(:disabled) {
+    border-color: #FFD21F;
+    background-color: #FFD21F;
+    color: #171717;
+}
+
+.team-controls button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.team-controls button:focus-visible {
+    outline: 3px solid #FFD21F;
+    outline-offset: 3px;
+}
+
+
+/* ==============================
+   MEET THE TEAM RESPONSIVENESS
+============================== */
+
+/* Tablets: 2 cards */
+
+@media (max-width: 991px) {
+
+    #team-section {
+        --team-visible: 2;
+        padding: 65px 0;
+    }
+
+    .team-card {
+        flex: 0 0 calc((100% - 24px) / 2);
+    }
+
+}
+
+/* Phones: 1 card */
+
+@media (max-width: 600px) {
+
+    #team-section {
+        --team-visible: 1;
+        padding: 55px 0;
+    }
+
+    .team-heading h2 {
+        font-size: 2rem;
+    }
+
+    .team-card {
+        flex: 0 0 100%;
+    }
+
+    .team-info {
+        padding: 20px 16px;
+    }
+
+}

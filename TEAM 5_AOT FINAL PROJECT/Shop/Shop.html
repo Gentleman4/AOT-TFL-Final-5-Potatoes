@@ -1,0 +1,374 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | Bluewire Tech</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Shop.css">
+</head>
+
+<body>
+
+    <!-- MAIN NAVBAR -->
+    <nav class="navbar navbar-expand-lg bw-navbar-main">
+
+        <div class="container-fluid">
+
+            <!-- BRAND LOGO -->
+            <a class="navbar-brand" href="../Home.html">
+                <img src="../Images/BlueprintLogo.png" alt="Bluewire Logo" class="navbar-logo">
+                BLUEWIRE TECH
+            </a>
+
+            <!-- MOBILE TOGGLE BUTTON -->
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#bluewireNavbar"
+                aria-controls="bluewireNavbar"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- NAVBAR CONTENT -->
+            <div class="collapse navbar-collapse bw-navbar-content" id="bluewireNavbar">
+
+                <!-- SEARCH BAR -->
+                <form class="bw-search" role="search">
+                    <input type="search" placeholder="Search Bluewire Tech..." aria-label="Search">
+
+                    <button type="submit">
+                        <img src="../Images/Mg.png" alt="Search">
+                    </button>
+                </form>
+
+                <!-- NAVIGATION LINKS -->
+                <ul class="navbar-nav">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="../Home.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link shop-button active" href="Shop.html">
+                            Shop
+                            <span class="shop-arrow">→</span>
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="../Accessories/Accesories.html">Accessories</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="../Form/Form.html">Contact & Support</a>
+                    </li>
+
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+    
+    <!-- SECONDARY NAVIGATION BAR -->
+    <div class="bw-category-bar">
+
+        <div class="bw-category-links">
+
+            <a href="#styles" class="category-all">Explore Styles</a>
+            <a href="#minimalist">Minimalist</a>
+            <a href="#bold">Bold & Colorful</a>
+            <a href="#modern">Modern & Sleek</a>
+            <a href="#creative">Soft & Creative</a>
+            <a href="#devices">Shop by Device</a>
+            <a href="#match">Find Your Match</a>
+
+        </div>
+
+    </div>
+
+    <!-- SHOP HERO -->
+    <section class="shop-hero">
+    <div class="shop-hero-content">
+        <p class="shop-eyebrow">FUNCTION, WITH FLAIR.</p>
+
+        <h1>
+            Tech That Feels Like
+            <span>YOU.</span>
+        </h1>
+
+        <a href="#styles" class="shop-primary-button">
+            Discover Your Style →
+        </a>
+    </div>
+</section>
+
+    <!-- EXPLORE YOUR AESTHETIC -->
+    <section class="style-section" id="styles">
+        <div class="shop-section-heading">
+
+            <p class="shop-eyebrow">MADE TO MATCH YOU</p>
+
+            <h2>Explore Your Aesthetic</h2>
+
+            <span>
+                Different personalities. Different styles. Find the one that feels like you.
+            </span>
+
+        </div>
+        <div class="style-grid">
+
+            <!-- MINIMALIST -->
+            <a href="#minimalist" class="style-card" id="minimalist">
+
+                <img src="../Images/Minimal.jpeg" alt="Minimalist tech accessories">
+
+                <div class="style-overlay">
+                    <p>01 / CLEAN & SIMPLE</p>
+                    <h3>Minimalist</h3>
+                    <span>Simple, clean, and understated →</span>
+                </div>
+
+            </a>
+
+
+            <!-- BOLD AND COLORFUL -->
+            <a href="#bold" class="style-card" id="bold">
+
+                <img src="../Images/Colorful.jpeg" alt="Bold and colorful tech accessories">
+
+                <div class="style-overlay">
+                    <p>02 / STAND OUT</p>
+                    <h3>Bold & Colorful</h3>
+                    <span>Expressive, vibrant, and playful →</span>
+                </div>
+
+            </a>
+
+
+            <!-- MODERN AND SLEEK -->
+            <a href="#modern" class="style-card" id="modern">
+
+                <img src="../Images/Modern.jpeg" alt="Modern and sleek tech accessories">
+
+                <div class="style-overlay">
+                    <p>03 / REFINED STYLE</p>
+                    <h3>Modern & Sleek</h3>
+                    <span>Dark, refined, and sophisticated →</span>
+                </div>
+
+            </a>
+
+
+            <!-- SOFT AND CREATIVE -->
+            <a href="#creative" class="style-card" id="creative">
+
+                <img src="../Images/Creative.jpeg" alt="Soft and creative tech accessories">
+
+                <div class="style-overlay">
+                    <p>04 / SHOW YOUR CREATIVITY</p>
+                    <h3>Soft & Creative</h3>
+                    <span>Pastel, artistic, and individual →</span>
+                </div>
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- SHOP BY DEVICE -->
+    <section class="device-section" id="devices">
+
+        <div class="shop-section-heading">
+
+            <p class="shop-eyebrow">FIND WHAT FITS</p>
+
+            <h2>Shop by Device</h2>
+
+            <span>
+                Looking for something specific? Explore accessories for your everyday technology.
+            </span>
+
+        </div>
+
+
+        <div class="device-grid">
+
+            <a href="../Accessories/Accesories.html" class="device-card">
+
+                <div class="device-icon">
+                    <img src="../Images/PhoneCase.jpeg" alt="Phone">
+                </div>
+
+                <h3>Phones</h3>
+                <p>Cases, protection, and everyday essentials.</p>
+                <span>Explore Phone Accessories →</span>
+
+            </a>
+
+
+            <a href="../Accessories/Accesories.html" class="device-card">
+
+                <div class="device-icon">
+                    <img src="../Images/LaptopAccessory.jpeg" alt="Laptop">
+                </div>
+
+                <h3>Laptops</h3>
+                <p>Personalize and protect your laptop setup.</p>
+                <span>Explore Laptop Accessories →</span>
+
+            </a>
+
+
+            <a href="../Accessories/Accesories.html" class="device-card">
+
+                <div class="device-icon">
+                    <img src="../Images/Headphones.jpeg" alt="Headphones">
+                </div>
+
+                <h3>Headphones</h3>
+                <p>Accessories that make your audio gear yours.</p>
+                <span>Explore Headphone Accessories →</span>
+
+            </a>
+
+            <a href="../Accessories/Accesories.html" class="device-card">
+
+                <div class="device-icon">
+                    <img src="../Images/Case Tablet.jpg" alt="Tablet">
+                </div>
+
+                <h3>Tablets</h3>
+                <p>Cases, sleeves, and accessories for your tablet.</p>
+                <span>Explore Tablet Accessories →</span>
+
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- FIND YOUR TECH MATCH -->
+    <section class="match-section" id="match">
+
+        <div class="match-image">
+            <img src="../Images/Phonecases.jpeg"
+                alt="A collection of colorful tech accessories">
+        </div>
+
+        <div class="match-content">
+
+            <h2>Not Sure Where to Start?</h2>
+
+            <h3>Find Your Tech Match.</h3>
+
+            <p>
+                Everyone has their own style. Answer a few simple questions
+                about your personality, favorite colors, and devices to discover
+                accessories that match you.
+            </p>
+
+            <a href="../Form/Form.html#tech-match" class="shop-primary-button">
+                Find My Tech Match →
+            </a>
+
+        </div>
+
+    </section>
+    
+     <!-- FOOTER -->
+    <footer class = "bw-footer">
+            <div class = "bw-footer-top">
+
+            <div class = "bw-newsletter">
+        <h3>Stay plugged into Bluewire</h3>
+        <p>Get early access to hardware drops, software updates, and insider tech news</p>
+        <form class = "bw-form" onsubmit = "event.preventDefault()">
+            <input type = "email" placeholder = "Enter Your Email" required>
+            <button type = "submit" >Sign Up</button>
+        </form>
+    </div>
+
+    <div class = "bw-links-grid">
+        <div class = "bw-col">
+            <h4>About Bluewire</h4>
+            <ul>
+                <li><a href = "#">Our Story</a></li>
+                <li><a href = "#">The Bluewire Standard</a></li>
+                <li><a href = "#">Sustainability</a></li>
+                <li><a href = "#">Career</a></li>
+                <li><a href = "#">Press & Media</a></li>
+            </ul>
+        </div>
+    </div>
+    
+        <div class = "bw-col">
+            <h4>Products and Tech</h4>
+            <ul>
+                <li><a href = "#">Hardware</a></li>
+                <li><a href = "#">accessories</a></li>
+                <li><a href = "#">Bluewire OS</a></li>
+                <li><a href = "#">Enterprise</a></li>
+                <li><a href = "#">Collabs</a></li>
+            </ul>
+        </div>
+    
+        <div class = "bw-col">
+            <h4>Support</h4>
+            <ul>
+                <li><a href = "#">Help Center / FAQs</a></li>
+                <li><a href = "#">Track Order</a></li>
+                <li><a href = "#">Warranty & Returns</a></li>
+                <li><a href = "#">Contact Us</a></li>
+                <li><a href = "#">System Status</a></li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+      <div class="bw-footer-mid">
+         <div class="bw-socials">
+            <a href="#" class="bw-social-btn" aria-label="X">X</a>
+            <a href="#"class="bw-social-btn"aria-label="Instagram">IG</a> 
+            <a href="#" class="bw-social-btn" aria-label="YouTube">YT</a>
+            <a href="#" class="bw-social-btn" aria-label="TikTok">TT</a> 
+            <a href="#" class="bw-social-btn" aria-label="Discord">DC</a>
+         </div>      
+
+ <div>
+      <select class="bw-lang-select" aria-label="Select Language">
+        <option value="en">🌐 English (US)</option>
+        <option value="es">🌐 Español</option>
+        <option value="fr">🌐 Français</option>
+        <option value="jp">🌐 日本語</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="bw-footer-bottom">
+    <div>Copyright © 2026 Bluewire Inc. All rights reserved.</div>
+    <div class="bw-legal-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+      <a href="#">Cookie Settings</a>
+    </div>
+  </div>
+    
+  <div class="bw-watermark">BLUEWIRE</div>
+    </footer>
+
+
+    <!-- BOOTSTRAP JAVASCRIPT -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

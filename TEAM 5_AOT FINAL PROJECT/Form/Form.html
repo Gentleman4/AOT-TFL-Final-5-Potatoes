@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Contact & Support | Bluewire Tech</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+        <link rel="stylesheet" href="form.CSS">
+
+         <!-- Google Font: Kanit -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="../index.css">
+    </head>
+
+    <body>
+
+        <!-- MAIN NAVBAR -->
+        <nav class="navbar navbar-expand-lg bw-navbar-main">
+
+        <div class="container-fluid">
+
+            <!-- BRAND LOGO -->
+            <a class="navbar-brand" href="index.html">
+                <img src="../Images/BlueprintLogo.png" alt="Bluewire Logo" class="navbar-logo">
+                BLUEWIRE TECH
+            </a>
+
+            <!-- MOBILE TOGGLE BUTTON -->
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#bluewireNavbar"
+                aria-controls="bluewireNavbar"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- NAVBAR CONTENT -->
+            <div class="collapse navbar-collapse bw-navbar-content" id="bluewireNavbar">
+
+                <!-- SEARCH BAR -->
+                <form class="bw-search" role="search">
+                    <input type="search" placeholder="Search Bluewire Tech..." aria-label="Search">
+
+                    <button type="submit">
+                        <img src="./Images/Mg.png" alt="Search">
+                    </button>
+                </form>
+                <!-- NAVIGATION LINKS -->
+                    <ul class="navbar-nav">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="../Home.html">Home</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link shop-button active" href="../Shop/Shop.html">
+                                Shop
+                                <span class="shop-arrow">→</span>
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="./Accessories/Accesories.html">Accessories</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="../Form/Form.html">Contact & Support</a>
+                        </li>
+
+                    </ul>
+
+            </div>
+        </div>
+        </nav>
+
+        <!-- SECONDARY CATEGORY NAVBAR -->
+        <div class="bw-category-bar">
+
+        <div class="bw-category-links">
+
+            <a href="Shop.html" class="category-all">All Categories</a>
+
+            <a href="Shop.html">Phone Accessories</a>
+
+            <a href="Shop.html">Headphone Accessories</a>
+
+            <a href="Shop.html">Laptop Covers</a>
+
+            <a href="Shop.html">Screen Protectors</a>
+
+            <a href="Shop.html">Chargers</a>
+
+        </div>
+
+        </div>
+
+        <!-- PAGE HEADER -->
+        <header class="support-header text-center">
+            <div class="container">
+                <p class="support-tagline">FUNCTION, WITH FLAIR.</p>
+                <h1>We're Here to Help.</h1>
+                <p>Questions, concerns, or need a little guidance? Bluewire Tech has you covered.</p>
+            </div>
+        </header>
+
+        <!-- CONTACT FORM -->
+        <section class="contact-section py-5">
+            <div class="container">
+                <div class="section-heading text-center mb-5">
+                    <h2>Get in Touch</h2>
+                    <p>Have a question? Send our team a message.</p>
+                </div>
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <form id="contactForm">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="firstName" class="form-label">First Name</label>
+                                    <input type="text" class="form-control" id="firstName" name="firstName" placeholder="Enter your first name" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="lastName" class="form-label">Last Name</label>
+                                    <input type="text" class="form-control" id="lastName" name="lastName" placeholder="Enter your last name" required>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Email Address</label>
+                                <input type="email" class="form-control" id="email" name="email" placeholder="example@email.com" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="reason" class="form-label">What can we help you with?</label>
+                                <select class="form-select" id="reason" name="reason" required>
+                                    <option value="" selected disabled>Select a topic</option>
+                                    <option value="product">Product Question</option>
+                                    <option value="order">Order Information</option>
+                                    <option value="shipping">Shipping & Delivery</option>
+                                    <option value="return">Returns & Exchanges</option>
+                                    <option value="other">Something Else</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label for="message" class="form-label">Your Message</label>
+                                <textarea class="form-control" id="message" name="message" rows="5" placeholder="Tell us how we can help..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn contact-btn">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRODUCT QUIZ -->
+        <section class="quiz-section py-5">
+            <div class="container">
+                <div class="section-heading text-center mb-5">
+                    <p class="support-tagline">A LITTLE HELP FINDING YOUR STYLE</p>
+                    <h2>Find Your Tech Match</h2>
+                    <p>Not sure what you need? Answer a few questions to discover which accessories might suit you.</p>
+                </div>
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <form id="productQuiz">
+                            <div class="quiz-question mb-4">
+                                <h4>1. What device do you use most?</h4>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="device" id="phone" value="phone" required>
+                                    <label class="form-check-label" for="phone">Smartphone</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="device" id="laptop" value="laptop">
+                                    <label class="form-check-label" for="laptop">Laptop</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="device" id="tablet" value="tablet">
+                                    <label class="form-check-label" for="tablet">Tablet</label>
+                                </div>
+                            </div>
+                            <div class="quiz-question mb-4">
+                                <h4>2. What matters most to you?</h4>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="priority" id="style" value="style" required>
+                                    <label class="form-check-label" for="style">Personal style and appearance</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="priority" id="function" value="function">
+                                    <label class="form-check-label" for="function">Everyday convenience and function</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="priority" id="protection" value="protection">
+                                    <label class="form-check-label" for="protection">Protection and durability</label>
+                                </div>
+                            </div>
+                            <div class="quiz-question mb-4">
+                                <h4>3. Which accessory interests you most?</h4>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="accessory" id="cases" value="cases" required>
+                                    <label class="form-check-label" for="cases">Phone or laptop cases</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="accessory" id="audio" value="audio">
+                                    <label class="form-check-label" for="audio">Headphones and audio accessories</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="accessory" id="chargers" value="chargers">
+                                    <label class="form-check-label" for="chargers">Chargers and cables</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="accessory" id="screen" value="screen">
+                                    <label class="form-check-label" for="screen">Screen protectors</label>
+                                </div>
+                            </div>
+                            <button type="submit" class="btn quiz-btn">Find My Tech Match</button>
+                            <div id="quizResult" class="mt-4" aria-live="polite"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ SECTION -->
+        <section class="faq-section py-5">
+            <div class="container">
+                <div class="section-heading text-center mb-5">
+                    <h2>Frequently Asked Questions</h2>
+                    <p>Quick answers to questions you may have.</p>
+                </div>
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <div class="faq-item mb-3">
+                            <details>
+                                <summary>What products does Bluewire Tech offer?</summary>
+                                <p>Bluewire Tech offers everyday tech accessories, including phone cases, headphones, chargers, laptop covers, and screen protectors.</p>
+                            </details>
+                        </div>
+                        <div class="faq-item mb-3">
+                            <details>
+                                <summary>How can I contact customer support?</summary>
+                                <p>You can use the contact form above to send our team a question or concern.</p>
+                            </details>
+                        </div>
+                        <div class="faq-item mb-3">
+                            <details>
+                                <summary>How do I choose the right accessory?</summary>
+                                <p>Try our Find Your Tech Match quiz to explore accessories based on your device and preferences.</p>
+                            </details>
+                        </div>
+                        <div class="faq-item mb-3">
+                            <details>
+                                <summary>Can I ask questions about a product?</summary>
+                                <p>Absolutely! Select "Product Question" in the contact form and tell us what you would like to know.</p>
+                            </details>
+                        </div>
+                        <div class="faq-item mb-3">
+                            <details>
+                                <summary>What makes Bluewire Tech different?</summary>
+                                <p>We believe everyday technology should combine function with personal style.</p>
+                            </details>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class = "bw-footer">
+            <div class = "bw-footer-top">
+
+            <div class = "bw-newsletter">
+        <h3>Stay plugged into Bluewire</h3>
+        <p>Get early access to hardware drops, software updates, and insider tech news</p>
+        <form class = "bw-form" onsubmit = "event.preventDefault()">
+            <input type = "email" placeholder = "Enter Your Email" required>
+            <button type = "submit" >Sign Up</button>
+        </form>
+    </div>
+
+    <div class = "bw-links-grid">
+        <div class = "bw-col">
+            <h4>About Bluewire</h4>
+            <ul>
+                <li><a href = "#">Our Story</a></li>
+                <li><a href = "#">The Bluewire Standard</a></li>
+                <li><a href = "#">Sustainability</a></li>
+                <li><a href = "#">Career</a></li>
+                <li><a href = "#">Press & Media</a></li>
+            </ul>
+        </div>
+    </div>
+    
+        <div class = "bw-col">
+            <h4>Products and Tech</h4>
+            <ul>
+                <li><a href = "#">Hardware</a></li>
+                <li><a href = "#">accessories</a></li>
+                <li><a href = "#">Bluewire OS</a></li>
+                <li><a href = "#">Enterprise</a></li>
+                <li><a href = "#">Collabs</a></li>
+            </ul>
+        </div>
+    
+        <div class = "bw-col">
+            <h4>Support</h4>
+            <ul>
+                <li><a href = "#">Help Center / FAQs</a></li>
+                <li><a href = "#">Track Order</a></li>
+                <li><a href = "#">Warranty & Returns</a></li>
+                <li><a href = "#">Contact Us</a></li>
+                <li><a href = "#">System Status</a></li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+      <div class="bw-footer-mid">
+         <div class="bw-socials">
+            <a href="#" class="bw-social-btn" aria-label="X">X</a>
+            <a href="#"class="bw-social-btn"aria-label="Instagram">IG</a> 
+            <a href="#" class="bw-social-btn" aria-label="YouTube">YT</a>
+            <a href="#" class="bw-social-btn" aria-label="TikTok">TT</a> 
+            <a href="#" class="bw-social-btn" aria-label="Discord">DC</a>
+         </div>      
+
+ <div>
+      <select class="bw-lang-select" aria-label="Select Language">
+        <option value="en">🌐 English (US)</option>
+        <option value="es">🌐 Español</option>
+        <option value="fr">🌐 Français</option>
+        <option value="jp">🌐 日本語</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="bw-footer-bottom">
+    <div>Copyright © 2026 Bluewire Inc. All rights reserved.</div>
+    <div class="bw-legal-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+      <a href="#">Cookie Settings</a>
+    </div>
+  </div>
+    
+  <div class="bw-watermark">BLUEWIRE</div>
+        </footer>
+
+        <!-- Bootstrap JavaScript -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
+           <script src="form.js"></script>
+    </body>
+</html>
+
